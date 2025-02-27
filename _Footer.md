@@ -1,0 +1,1 @@
+It is better to think hard and work soft than vice versa.
