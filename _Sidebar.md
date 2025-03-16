@@ -1,0 +1,1 @@
+Welcome to the side bar! What do you like to drink?
