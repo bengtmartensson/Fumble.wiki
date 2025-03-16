@@ -1,0 +1,3 @@
+Welcome to the fumble wiki!
+
+[[Nameofwikipage|Link Text]]
