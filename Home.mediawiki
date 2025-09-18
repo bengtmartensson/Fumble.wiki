@@ -1,3 +1,5 @@
 Welcome to the fumble wiki!
 [[Home]]
 [[Nameofwikipage|Link Text]]
+
+[[Main Page]]
